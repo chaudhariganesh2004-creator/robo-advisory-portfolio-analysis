@@ -1,0 +1,6 @@
+jupyterlab
+ipython
+numpy
+pandas
+matplotlib
+yfinance>=0.2.54
